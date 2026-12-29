@@ -1,0 +1,21 @@
+{
+  "name": "سجل العيادة — مشروع قواعد البيانات",
+  "short_name": "سجل العيادة",
+  "description": "منصة هندسية تفاعلية لتصميم وتنفيذ قاعدة بيانات نظام إدارة العيادات والمواعيد الطبية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

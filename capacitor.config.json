@@ -1,0 +1,10 @@
+{
+  "appId": "com.clinicdb.studio",
+  "appName": "سجل العيادة",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}

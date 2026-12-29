@@ -1,0 +1,16 @@
+{
+  "name": "clinic-db-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clinic Management Database Project App (Android + PWA)",
+  "scripts": {
+    "prepare:web": "node -e \"const fs=require('fs'),p=require('path');fs.rmSync('www',{recursive:true,force:true});fs.mkdirSync('www',{recursive:true});['index.html','manifest.json','sw.js','css','js','icons','database'].forEach(f=>fs.cpSync(f,p.join('www',f),{recursive:true}));\""
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/core": "^7.4.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0"
+  }
+}
